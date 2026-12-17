@@ -1062,6 +1062,7 @@ alert('Right-click is disabled!');
   
    window.addEventListener('load', () => {  
  //  alert(navigator.userAgent);
+ localStorage.setItem('prodowner', 'Vendor Details');
 const ua = navigator.userAgent;
 let browserInfo = "Other";
 if (ua.includes("Edg/") || ua.includes("EdgiOS")) {

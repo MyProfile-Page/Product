@@ -383,28 +383,32 @@ input[type=submit]:hover {
 .custom-table {
     border-collapse: collapse;
     table-layout: fixed; /* VERY IMPORTANT for percentage widths */
-    width: 94%;
+    width: 96%;
     font-family: Arial, sans-serif;
     
     margin-left: 1.0vw; 
     margin-right: 0.0vw; 
     border: 0.0vw solid grey; /* Light grey borders */
-  /*  background-color: #7a7a52;  */      
+  /*  background-color: #7a7a52;  */  
+  
 }   
 
+ .custom-table th, td {
+  border: 0px solid white;
+}
  .ulfont {
-    font-size: 0.9rem;
+    font-size: 0.8rem;
 }
 .firefox .ulfont {
-    font-size: 0.7rem;
+    font-size: 0.8rem;
 }
 .safari .ulfont {
-    font-size: 0.7rem;
+    font-size: 0.8rem;
 }
 .chrome .ulfont,
 .edge .ulfont,
 .opera .ulfont {
-    font-size: 0.9rem;
+    font-size: 0.8rem;
 }	
 
 .headerfont {
@@ -423,18 +427,18 @@ input[type=submit]:hover {
 }	
 
 .pwefont {
-    font-size: 1rem;
+    font-size: 0.7rem;
 }
 .firefox .pwefont {
-    font-size: 1rem;
+    font-size: 0.71rem;
 }
 .safari .pwefont {
-    font-size: 1rem;
+    font-size: 0.7m;
 }
 .chrome .pwefont,
 .edge .pwefont,
 .opera .pwefont {
-    font-size: 1rem;
+    font-size: 0.8rem;
 }	
 . preweight {
   font-weight: 100;
@@ -488,11 +492,11 @@ input[type=submit]:hover {
     
      .w3-txt-2 { 
             /* font-size: .6rem;   */		
-			border: 0.5px solid green;
+			border: 0px solid green;
 			text-align: center;
 			margin: 0 auto; 
 			color: white;
-			font-weight: 200;
+			font-weight: 500;
         }
 		
 	
@@ -590,7 +594,7 @@ input[type=submit]:hover {
   padding: 0px;
   height: 16dvh;
   border: 0px solid red;
-  width: 63%;
+  width: 68%;
 }
 .scroll-card {
   flex: 0 0 100%; /* Shows 80% of the card, hinting that more content exists */
@@ -636,20 +640,23 @@ input[type=submit]:hover {
     border: 0.0vw solid grey; /* Light grey borders */
   /*  background-color: #b3ffb3;  */    
 }   
+.custom-table th, td {
+  border: 0px solid white;
+}
 
 .ulfont {
     font-size: 1.2rem;
 }
 .firefox .ulfont {
-    font-size: 0.95rem;
+    font-size: 0.8rem;
 }
 .safari .ulfont {
-    font-size: 0.95rem;
+    font-size: 0.8rem;
 }
 .chrome .ulfont,
 .edge .ulfont,
 .opera .ulfont {
-    font-size: 1.1rem;
+    font-size: 0.9rem;
 }	
 
 .headerfont {
@@ -668,18 +675,18 @@ input[type=submit]:hover {
 }	
 
 .pwefont {
-    font-size: 1rem;
+    font-size: 0.8rem;
 }
 .firefox .pwefont {
-    font-size: 1rem;
+    font-size: 0.8rem;
 }
 .safari .pwefont {
-    font-size: 1rem;
+    font-size: 0.8rem;
 }
 .chrome .pwefont,
 .edge .pwefont,
 .opera .pwefont {
-    font-size: 1.2rem;
+    font-size: 0.9rem;
 }
 . preweight {
   font-weight: 300;
@@ -748,7 +755,7 @@ input[type=submit]:hover {
      
       .ul-cls-rvw {
        list-style-type: none; text-align: left;	   
-	   width: 94%;
+	   width: 89%;
 	    color: white;	
       }	
 	  
@@ -864,118 +871,38 @@ input[type=submit]:hover {
 	 
 	 
 	   
-<div class="gap1vh"></div>	   
+	   
 <div style="background-color: #1f1f14; border: 0px solid yellow; width: 100%;">	
 <div class="gap2vh"></div>
-<div class="w1-txt-1" style="color: white; font-weight: 600;" >Laptop ModelZ657x</div>
-<div class="gap3vh"></div>
-<div class="container-flex-row-top" style=" border: 0px solid yellow; " > 
 
+<div class="container-flex-row-top" style=" border: 0px solid yellow; " > 
+<p>&nbsp&nbsp</p>
 <div class="scroll-container-gal" style=" border: 0px solid blue; ">
-  <div class="scroll-card"><img src="330px-Laptop_(Pixi)-new2.png" alt="Item 1"></div>
-  <div class="scroll-card"><img src="330px-Laptop_(Pixi)-new2-rotate1.png" alt="Item 2"></div>
-  <div class="scroll-card"><img src="330px-Laptop_(Pixi)-new2-rotate2.png" alt="Item 3"></div>
+  <div class="scroll-card"><img src="e-item-side1-new.jpg" alt="Item 1"></div>
+  <div class="scroll-card"><img src="e-item-side2-new.jpg" alt="Item 2"></div>
+  <div class="scroll-card"><img src="e-item-side3-new.jpg" alt="Item 3"></div>
 </div>
-<p>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp</p>
+<p>&nbsp&nbsp&nbsp&nbsp</p>
 
 <ul class="ul-cls-rvw ulfont" style= "border: 0px solid green; color: white; ">  
-  <li style="white-space: pre-wrap;" >🏆  Quality Assured</li>
-  <li style="white-space: pre-wrap;">💰  Competitive Price</li>
-  <li style="white-space: pre-wrap;">⭐  Customer Satisfaction</li>
-  <li style="white-space: pre-wrap;">🔒  Warranty Support</li>   
+  <li class="pwefont" style="white-space: pre-wrap;">🏆  Quality Assured</li>
+  <li class="pwefont" style="white-space: pre-wrap;">💰  Competitive Price</li>
+  <li class="pwefont" style="white-space: pre-wrap;">⭐  Customer Satisfaction</li>
+  <li class="pwefont" style="white-space: pre-wrap;">🚚  Fast Delivery</li>
+  <li class="pwefont" style="white-space: pre-wrap;">🔒  Warranty Support</li>   
 </ul>  
 	    
 </div>
+<div class="gap2vh"></div>	
 
-<p class="common-attr-lnk" style="color: #ffffcc;"><a href= "https://commons.wikimedia.org/wiki/File:Laptop_(Pixi).png"><strong style="color:yellow; font-size: 20px;">&#8646</strong>&nbsp&nbsp&nbspPhotos From Wikimedia Commons.</a></p>
-<div class="gap1vh"></div>
-</div>
-<div class="gap1vh"></div>
+<div class="container-flex-row-top" style=" border: 0px solid yellow; " > 
 
-	   
-      
-		  
-	<div style="background-color: #1f1f14; border: 0px solid yellow;">
-          <div class="gap1vh"></div>	
-		  <div class="ul-cls headerfont" style="color: #ffffcc; text-decoration: underline;  border: 0px solid red; ">Product Details</div>
-		  <div class="gap2vh"></div>
-<table class="custom-table">
-    <thead>     
-      <tr style="height: 3dvh">
-        <th class="ulfont" style="text-align: left; width: 25%; font-weight: 400; color:white;  ">Name:</th>
-        <th class="ulfont" style="text-align: left; width: 75%; font-weight: 400; color:white;  ">Laptop Uniwell R300</th>              
-      </tr>
-	   <tr style="height: 3dvh">
-        <th class="ulfont" style="text-align: left; width: 25%; font-weight: 400; color:white; ">Desc:</th>
-        <th class="ulfont" style="text-align: left; width: 75%; font-weight: 400; color:white;  ">500 Hertz CPU, 64 GB Ram,14</th>
-	   </tr>
-       <tr style="height: 3dvh">   
-        <th class="ulfont" style="text-align: left; width: 25%; font-weight: 400; color:white; ">Category:</th>
-        <th class="ulfont" style="text-align: left; width: 75%; font-weight: 400; color:white; ">Electrical Goods</th>		
-      </tr>	
-	  
-	 <tr style="height: 3dvh">
-        <th class="ulfont" style="text-align: left; width: 25%; font-weight: 400; color:white;  ">Package:</th>
-        <th class="ulfont" style="text-align: left; width: 75%; font-weight: 400; color:white; ">Carton Box</th>              
-      </tr>
-	  <tr style="height: 3dvh">
-        <th class="ulfont" style="text-align: left; width: 25%; font-weight: 400; color:white;  ">Weight:</th>
-        <th class="ulfont" style="text-align: left; width: 75%; font-weight: 400; color:white;  ">1.5 Kg</th>
-	   </tr>
-       <tr style="height: 3dvh">  
-        <th class="ulfont" style="text-align: left; width: 25%; font-weight: 400; color:white; ">Lifespan:</th>
-        <th class="ulfont" style="text-align: left; width: 75%; font-weight: 400; color:white;  ">Permanent</th>		
-      </tr>	
-	  
-	   <tr style="height: 3dvh">
-        <th class="ulfont" style="text-align: left; width: 25%; font-weight: 400; color:white;  ">Unit:</th>
-        <th class="ulfont" style="text-align: left; width: 75%; font-weight: 400; color:white;  ">Each</th>
-	   </tr>
-       <tr style="height: 3dvh">   
-        <th class="ulfont" style="text-align: left; width: 25%; font-weight: 400; color:white;  ">Price:</th>
-        <th class="ulfont" style="text-align: left; width: 75%; font-weight: 400; color:white;  ">$350.00</th>		
-      </tr>	
-  	  
-    </thead>
-    </table>
-    <div class="gap2vh"></div> 	
-  </div>
-<div class="gap2vh"></div>
 
- 	  
- <div style="background-color: #1f1f14; border: 0px solid yellow;">	
-<div class="gap1vh"></div> 
-<div class="ul-cls headerfont" style="color: #ffffcc; text-decoration: underline;  border: 0px solid red; ">Supplier/Distributor Details</div>
-<div class="gap2vh"></div>
-
-<table class="custom-table">
-    <thead>     
-      <tr style="height: 3dvh">
-        <th class="ulfont" style="text-align: left; width: 20%; font-weight: 400; color:white; ">Name:</th>
-        <th class="ulfont" style="text-align: left; width: 80%; font-weight: 400; color:white;  ">Alpha & Beta Ltd.</th>              
-      </tr>
-	    <tr style="height: 3dvh">
-        <th class="ulfont" style="text-align: left; width: 20%; font-weight: 400; color:white;  ">Addr:</th>
-        <th class="ulfont" style="text-align: left; width: 80%; font-weight: 400; color:white;  ">Garden St. No. 236, New City, CA</th>
-	   </tr>
-        <tr style="height: 3dvh">	   
-        <th class="ulfont" style="text-align: left; width: 20%; font-weight: 400; color:white;  ">Type:</th>
-        <th class="ulfont" style="text-align: left; width: 80%; font-weight: 400; color:white;  ">Distributors of Electronic Products</th>		
-      </tr>	  
-    </thead>
-    </table>
-    
-
-    <div class="gap2vh"></div>
-	<div class="container-flex-row-bottom" > 
-	<ul class="ul-cls-rvw ulfont" > 
-	<li>
   <a href="tel:+16479379234"  >
             <span style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:#0078D4;font-family:Arial,sans-serif; justify-content: center; border: 0.0px solid white; color: red; padding: 1px; font: 20px;"> ☎</span>
-            <span class="w3-txt-2 pwefont" style="color: white; ">&nbsp&nbspPhone</span>
+            <span class="w3-txt-2 pwefont" style="color: white; ">&nbsp&nbspPhone&nbsp&nbsp</span>
          </a>         
-  </li>
-  <li>
+  
    <a href="https://wa.me/14165551234?text=I%20am%20interested%20in%20your%20product" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:#0078D4;font-family:Arial,sans-serif; justify-content: center; border: 0.0px solid white; color: #57afdb; padding: 1px; font: 20px;">
        
         <svg 
@@ -987,10 +914,9 @@ input[type=submit]:hover {
     <path d="M12.04 2C6.52 2 2.04 6.48 2.04 12c0 1.77.46 3.5 1.33 5.03L2 22l5.13-1.34A9.95 9.95 0 0 0 12.04 22C17.56 22 22.04 17.52 22.04 12S17.56 2 12.04 2zm0 18.2c-1.53 0-3.02-.4-4.33-1.15l-.31-.18-3.04.79.81-2.96-.2-.31a8.15 8.15 0 1 1 7.07 3.81zm4.47-5.98c-.24-.12-1.41-.69-1.63-.77-.22-.08-.38-.12-.54.12s-.61.77-.75.93c-.14.16-.28.18-.52.06-.24-.12-1.02-.38-1.95-1.22-.72-.64-1.21-1.43-1.35-1.67-.14-.24-.01-.37.11-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.31-.74-1.79-.2-.48-.4-.42-.54-.43h-.46c-.16 0-.42.06-.64.3s-.85.83-.85 2.01.87 2.32.99 2.48c.12.16 1.71 2.61 4.14 3.66.58.25 1.03.39 1.38.5.58.18 1.1.16 1.52.1.46-.07 1.41-.58 1.61-1.14.2-.56.2-1.04.14-1.14-.06-.1-.22-.16-.46-.28z"
          fill="#25D366" />
 </svg>
-        <span  class="w3-txt-2 pwefont" style="color: white; " >&nbsp&nbspWhatsApp</span>		
+        <span  class="w3-txt-2 pwefont" style="color: white; " >&nbsp&nbspWhatsApp&nbsp&nbsp</span>		
     </a>       
-  </li>
-  <li>
+ 
    <a href="mailto:info@growlite.online" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:#0078D4;font-family:Arial,sans-serif; justify-content: center; border: 0.0px solid white; color: #57afdb; padding: 1px;  ">
     <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
         <path d="M20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 8L12 13L4 8V6L12 11L20 6V8Z"/>
@@ -998,16 +924,218 @@ input[type=submit]:hover {
     <span class="w3-txt-2 pwefont" style="color: white; ">&nbsp&nbspEmail</span>
 	 
 </a>
-  </li>
-  
-</ul> 
+ 
 
-<img src="whiterose-nb-AI-new6.png" alt="Descr" style= "border: 0px solid yellow; top: 3dvh;">
-
-</div>
 </div>
 <div class="gap2vh"></div>
-<div class="smoothBlink" style="margin: 0 auto; color:red; font-weight: 600;">A Sample ProductSnap </div>
+
+	   
+      
+		  
+	<div style="background-color: #1f1f14; border: 0px solid yellow;">
+<div class="container-flex-row-top" style=" border: 0px solid red; " >           
+<table id = "identification" class="custom-table" style="width: 100%">
+    <colgroup>
+        <col style="width:20%;">
+        <col style="width:80%;">
+    </colgroup>  
+    <thead>  
+	
+	   <tr style="height: 3dvh">
+        <th colspan="2" class="ulfont" style="text-decoration: underline; text-align: left; font-weight: 500; color: #ffffcc;   ">Product Identification</th>                     
+      </tr>  
+	  <tr style="height: 1dvh">
+        <th colspan="2" class="ulfont" style="text-decoration: underline; text-align: left; font-weight: 500; color: #ffffcc;   "></th>                     
+      </tr>  
+       <tr style="height: 3dvh">
+        <td class="ulfont" style="text-align: left; width: 28%; font-weight: 400; color:white;  ">Category:</td>
+        <td class="ulfont" style="text-align: left; width: 72%; font-weight: 400; color:white;  ">Electrical Products</td>              
+      </tr>	  
+      <tr style="height: 3dvh">
+        <td class="ulfont" style="text-align: left; width: 28%; font-weight: 400; color:white;  ">Name:</td>
+        <td class="ulfont" style="text-align: left; width: 72%; font-weight: 400; color:white;  ">Table Lamps Set</td>              
+      </tr>
+	   <tr style="height: 3dvh">
+        <td class="ulfont" style="text-align: left; width: 28%; font-weight: 400; color:white; ">Descp:</td>
+        <td class="ulfont" style="text-align: left; width: 72%; font-weight: 400; color:white;  "> Table Lamp Black & Grey Shade Cover.</td>
+	   </tr>
+       
+	  
+	  			
+  	  
+    </thead>
+    </table>
+	</div>
+	<div class="gap2vh"></div>
+	<div class="container-flex-row-top" style=" border: 0px solid red; " > 
+	<table id = "specification" class="custom-table">
+    <colgroup>
+        <col style="width:28%;">
+        <col style="width:72%;">
+    </colgroup>  
+    <thead>  
+	
+	  
+       
+	  <tr style="height: 3dvh">
+        <th colspan="2" class="ulfont" style="text-decoration: underline; text-align: left; font-weight: 500; color: #ffffcc;   ">Product Specifications</th>                     
+      </tr>  
+	  <tr style="height: 1dvh">
+        <th colspan="2" class="ulfont" style="text-decoration: underline; text-align: left; font-weight: 500; color: #ffffcc;   "></th>                     
+      </tr>  
+	 <tr style="height: 3dvh">
+        <td class="ulfont" style="text-align: left; width: 28%; font-weight: 400; color:white;  ">State:</td>
+        <td class="ulfont" style="text-align: left; width: 72%; font-weight: 400; color:white; ">Solid</td>              
+      </tr>
+	  <tr style="height: 3dvh">
+        <td class="ulfont" style="text-align: left; width: 28%; font-weight: 400; color:white;  ">Unitt:</td>
+        <td class="ulfont" style="text-align: left; width: 72%; font-weight: 400; color:white;  ">Each</td>
+	   </tr>
+       <tr style="height: 3dvh">  
+        <td class="ulfont" style="text-align: left; width: 28%; font-weight: 400; color:white; ">Type:</td>
+        <td class="ulfont" style="text-align: left; width: 72%; font-weight: 400; color:white;  ">Non-consum</td>		
+      </tr>	
+	  
+	   <tr style="height: 3dvh">
+        <td class="ulfont" style="text-align: left; width: 28%; font-weight: 400; color:white;  ">Expiry:</td>
+        <td class="ulfont" style="text-align: left; width: 72%; font-weight: 400; color:white;  ">Not Applicable</td>
+	   </tr>
+       <tr style="height: 3dvh">   
+        <td class="ulfont" style="text-align: left; width: 28%; font-weight: 400; color:white;  ">Color:</td>
+        <td class="ulfont" style="text-align: left; width: 72%; font-weight: 400; color:white;  ">Black</td>		
+      </tr>	
+	   <tr style="height: 3dvh">
+        <td class="ulfont" style="text-align: left; width: 20%; font-weight: 400; color:white; ">Weight:</td>
+        <td class="ulfont" style="text-align: left; width: 80%; font-weight: 400; color:white;  ">1.5 Kg.</td>              
+      </tr>
+	  			
+  	  
+    </thead>
+    </table>
+	<div class="gap2vh"></div>
+	
+	<table id = "pricing" class="custom-table">
+    <colgroup>
+        <col style="width:55%;">
+        <col style="width:45%;">
+    </colgroup>  
+    <thead>  
+	
+	  
+	   <tr style="height: 3dvh">
+        <th colspan="2" class="ulfont" style="text-decoration: underline; text-align: left; font-weight: 500; color: #ffffcc;   ">Pricing</th>                     
+      </tr> 
+      <tr style="height: 1dvh">
+        <th colspan="2" class="ulfont" style="text-decoration: underline; text-align: left; font-weight: 500; color: #ffffcc;   "></th>                     
+      </tr>  	  
+	    <tr style="height: 3dvh">
+        <td class="ulfont" style="text-align: left; width: 60%; font-weight: 400; color:white;  ">Unit Price:</td>
+        <td class="ulfont" style="text-align: left; width: 40%; font-weight: 400; color:white;  ">$50.00</td>
+	   </tr>
+       
+        <tr style="height: 3dvh">	   
+        <td class="ulfont" style="text-align: left; width: 60%; font-weight: 400; color:white;  ">Retail Price:</td>
+        <td class="ulfont" style="text-align: left; width: 40%; font-weight: 400; color:white;  ">$59.99</td>		
+        </tr>
+        <tr style="height: 3dvh">	   
+        <td class="ulfont" style="text-align: left; width: 60%; font-weight: 400; color:white;  ">Wholesle Pr:</td>
+        <td class="ulfont" style="text-align: left; width: 40%; font-weight: 400; color:white;  ">$39.99</td>		
+        </tr>	
+        <tr style="height: 3dvh">	   
+        <td class="ulfont" style="text-align: left; width: 60%; font-weight: 400; color:white;  ">Discount:</td>
+        <td class="ulfont" style="text-align: left; width: 40%; font-weight: 400; color:white;  ">10%</td>		
+        </tr>	
+		 <tr style="height: 3dvh">	   
+        <td class="ulfont" style="text-align: left; width: 60%; font-weight: 400; color:white;  ">Special Offer:</td>
+        <td class="ulfont" style="text-align: left; width: 40%; font-weight: 400; color:white;  ">Sale End</td>		
+        </tr>
+         <tr style="height: 3dvh">	   
+        <td class="ulfont" style="text-align: left; width: 60%; font-weight: 400; color:white;  "></td>
+        <td class="ulfont" style="text-align: left; width: 40%; font-weight: 400; color:white;  "></td>		
+        </tr>			
+        			
+  	  
+    </thead>
+    </table>
+	</div>
+    <div class="gap2vh"></div> 	
+	
+	<div class="container-flex-row-top" style=" border: 0px solid red; " > 
+	<table id = "payment" class="custom-table" style="width: 100%">
+    <colgroup>
+        <col style="width:28%;">
+        <col style="width:72%;">
+    </colgroup>  
+    <thead>  
+	
+	  
+	  	
+         <tr style="height: 3dvh">
+        <th colspan="2" class="ulfont" style="text-decoration: underline; text-align: left; font-weight: 500; color: #ffffcc;   ">Payment Section</th>                     
+      </tr> 
+      <tr style="height: 1dvh">
+        <th colspan="2" class="ulfont" style="text-decoration: underline; text-align: left; font-weight: 500; color: #ffffcc;   "></th>                     
+      </tr>  	  
+	    <tr style="height: 3dvh">
+        <td class="ulfont" style="text-align: left; width: 20%; font-weight: 400; color:white;  ">Online Pay:</td>
+        <td class="ulfont" style="text-align: left; width: 80%; font-weight: 400; color:white;  ">PayPal</td>
+	   </tr>
+        <tr style="height: 3dvh">	   
+        <td class="ulfont" style="text-align: left; width: 20%; font-weight: 400; color:white;  ">Offline Pay:</td>
+        <td class="ulfont" style="text-align: left; width: 80%; font-weight: 400; color:white;  ">Cash, Check</td>		
+        </tr>
+         
+  	  
+    </thead>
+    </table>
+	</div>
+    <div class="gap2vh"></div>
+	<div class="container-flex-row-top" style=" border: 0px solid red; " > 
+	<table id = "vendor" class="custom-table" style="width: 100%">
+    <colgroup>
+        <col style="width:28%;">
+        <col style="width:72%;">
+    </colgroup>  
+    <thead>  
+	
+	  
+	  	
+        		
+        </tr>
+          <tr style="height: 3dvh">
+        <th colspan="2" class="ulfont" style="text-decoration: underline; text-align: left; font-weight: 500; color: #ffffcc;" id="cust-desg">Vendor Details</th>                     
+        </tr> 
+		<tr style="height: 1dvh">
+        <th colspan="2" class="ulfont" style="text-decoration: underline; text-align: left; font-weight: 500; color: #ffffcc;   "></th>                     
+      </tr>  
+         <tr style="height: 3dvh">
+        <td class="ulfont" style="text-align: left; width: 20%; font-weight: 400; color:white;  ">Name:</td>
+        <td class="ulfont" style="text-align: left; width: 80%; font-weight: 400; color:white;  ">Best Electronics Equipment Products</td>
+	   </tr>
+       
+        <tr style="height: 3dvh">	   
+        <td class="ulfont" style="text-align: left; width: 20%; font-weight: 400; color:white;  ">Address:</td>
+        <td class="ulfont" style="text-align: left; width: 80%; font-weight: 400; color:white;  ">Missisauga, GTA, CA</td>		
+        </tr>
+		<tr style="height: 3dvh">	   
+        <td class="ulfont" style="text-align: left; width: 20%; font-weight: 400; color:white;  ">Deliv Area:</td>
+        <td class="ulfont" style="text-align: left; width: 80%; font-weight: 400; color:white;  ">Toronto, Vancouver, Ottawa</td>		
+        </tr>
+        <tr style="height: 3dvh">	   
+        <td class="ulfont" style="text-align: left; width: 20%; font-weight: 400; color:white;  ">Yr in Bus:</td>
+        <td class="ulfont" style="text-align: left; width: 80%; font-weight: 400; color:white;  ">20</td>		
+        </tr>			
+  	  
+    </thead>
+    </table>
+	</div>
+    <div class="gap2vh"></div>
+  </div>
+<div class="gap2vh"></div>
+
+ 	  
+ 
+<div class="smoothBlink" style="margin: 0 auto; text-align: center; color:red; font-weight: 600;">A Sample ProductSnap </div>
 
    
 	   </div>
@@ -1097,6 +1225,8 @@ input[type=submit]:hover {
   
    window.addEventListener('load', () => {  
  //  alert(navigator.userAgent);
+ const owner = localStorage.getItem('prodowner');
+ vendor.rows[0].cells[0].innerHTML = owner;
 const ua = navigator.userAgent;
 let browserInfo = "Other browser";
 if (ua.includes("Edg/") || ua.includes("EdgiOS")) {
@@ -1118,7 +1248,9 @@ else if (ua.includes("Safari/")) {
 	
 	
 }
-console.log(browserInfo); 
+console.log(browserInfo);
+console.log(owner); 
+ 
 
 
 

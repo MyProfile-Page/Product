@@ -1091,9 +1091,11 @@ input[type=submit]:hover {
    </div>
   
   <script>
-  
-  
-    
+   document.addEventListener('contextmenu', function(event) {
+event.preventDefault();
+alert('Right-click is disabled!');
+});
+     
   
    // Programmatic jumping without sliding
    const scroller = document.getElementById('main-scroller');

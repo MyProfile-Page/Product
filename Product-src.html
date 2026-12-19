@@ -337,7 +337,7 @@ input[type=submit]:hover {
 @media (min-width: 769px) {
 
 
-.scroll-container-gal {
+.gallery {
   display: flex;
   flex-direction: row;
   overflow-x: auto;
@@ -602,7 +602,7 @@ input[type=submit]:hover {
    ========================================== */
 @media (max-width: 769px) {
 
-.scroll-container-gal {
+.gallery {
   display: flex;
   flex-direction: row;
   overflow-x: auto;
@@ -935,7 +935,7 @@ input[type=submit]:hover {
 <div class="gap2vh"></div>
 <div class="container-flex-row-top" style=" border: 0px solid yellow; " > 
 <p>&nbsp&nbsp</p>
-<div class="scroll-container-gal" style=" border: 0px solid blue; ">
+<div class="gallery" style=" border: 0px solid blue; ">
   <div class="scroll-card"><img src="e-item-side1-new.jpg" alt="Item 1"></div>
   <div class="scroll-card"><img src="e-item-side2-new.jpg" alt="Item 2"></div>
   <div class="scroll-card"><img src="e-item-side3-new.jpg" alt="Item 3"></div>
@@ -1215,6 +1215,25 @@ console.log(browserInfo);
 
 });  
 
+let currentImage = 0;
+
+function automaticSlide() {
+    const gallery = document.querySelector(".gallery");
+    const images = gallery.children;
+
+    currentImage++;
+
+    if (currentImage >= images.length) {
+        currentImage = 0;
+    }
+
+    gallery.scrollTo({
+        left: currentImage * gallery.clientWidth,
+        behavior: "smooth"
+    });
+}
+
+setInterval(automaticSlide, 3000);
 
 
 </script>

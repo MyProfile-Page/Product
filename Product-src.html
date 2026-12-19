@@ -1203,6 +1203,54 @@ console.log(owner);
 
 
 });  
+
+<script>
+
+let currentImage = 0;
+
+function automaticSlide() {
+
+    const gallery = document.querySelector(".gallery");
+    const images = gallery.children;
+
+    currentImage++;
+
+    if (currentImage >= images.length) {
+        currentImage = 0;
+    }
+
+    gallery.scrollTo({
+        left: currentImage * gallery.clientWidth,
+        behavior: "smooth"
+    });
+}
+
+// Start automatic sliding
+
+
+let currentImage = 0;
+
+function automaticSlide() {
+    const gallery = document.querySelector(".scroll-container-gal");
+    const images = scroll-container-gal.children;
+
+    currentImage++;
+
+    if (currentImage >= images.length) {
+        currentImage = 0;
+    }
+
+    scroll-container-gal.scrollTo({
+        left: currentImage * scroll-container-gal.clientWidth,
+        behavior: "smooth"
+    });
+}
+
+setInterval(automaticSlide, 3000);
+
+
+</script>
+</body>
    
 </script>
 

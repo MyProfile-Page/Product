@@ -1058,7 +1058,7 @@ input[type=submit]:hover {
         <td class="tcfont" style="text-align: left; width: 72%; font-weight: 400; color:white;  ">Not Applicable</td>
 	   </tr>
        <tr style="height: 3dvh">   
-        <td class="tcfont" style="text-align: left; width: 28%; font-weight: 400; color:white;  ">Color:</td>
+        <td class="tcfont" id="ItemColor"style="text-align: left; width: 28%; font-weight: 400; color:white;  ">Color:</td>
         <td class="tcfont" style="text-align: left; width: 72%; font-weight: 400; color:white;  ">Black</td>		
       </tr>	
 	   <tr style="height: 3dvh">
@@ -1088,16 +1088,16 @@ input[type=submit]:hover {
         <th colspan="2" class="tcfont" style="text-decoration: underline; text-align: left; font-weight: 500; color: #ffffcc;   "></th>                     
       </tr>  	  
 	    <tr style="height: 3dvh">
-        <td class="tcfont" style="text-align: left; width: 60%; font-weight: 400; color:white;  ">Unit Price:</td>
+        <td class="tcfont" id="ItemUnitpr" style="text-align: left; width: 60%; font-weight: 400; color:white;  ">Unit Price:</td>
         <td class="tcfont" style="text-align: left; width: 40%; font-weight: 400; color:white;  ">$50.00</td>
 	   </tr>
        
         <tr style="height: 3dvh">	   
-        <td class="tcfont" style="text-align: left; width: 60%; font-weight: 400; color:white;  ">Retail Price:</td>
+        <td class="tcfont" id="ItemRetailpr" style="text-align: left; width: 60%; font-weight: 400; color:white;  ">Retail Price:</td>
         <td class="tcfont" style="text-align: left; width: 40%; font-weight: 400; color:white;  ">$59.99</td>		
         </tr>
         <tr style="height: 3dvh">	   
-        <td class="tcfont" style="text-align: left; width: 60%; font-weight: 400; color:white;  ">Wholesle Pr:</td>
+        <td class="tcfont" id="ItemWholesalepr" style="text-align: left; width: 60%; font-weight: 400; color:white;  ">Wholesle Pr:</td>
         <td class="tcfont" style="text-align: left; width: 40%; font-weight: 400; color:white;  ">$39.99</td>		
         </tr>	
         <tr style="height: 3dvh">	   
@@ -1181,6 +1181,7 @@ input[type=submit]:hover {
      
   
    // Programmatic jumping without sliding
+   let imageDetails = [];
    const scroller = document.getElementById('main-scroller');
     const dotButtons = document.querySelectorAll('.dot-button');
     const dropDown = document.getElementById('screen-jump');
@@ -1309,7 +1310,35 @@ function automaticSlide() {
     });
 }
 
-setInterval(automaticSlide, 30000);
+setInterval(automaticSlide, 300000);
+
+async function startGallery() {
+
+    try {
+
+        await loadImageDetails();
+
+        if (imageDetails.length === 0) {
+            console.log("No image records found.");
+            return;
+        }
+
+        // Display first image information
+        displayImageProperties(currentImage);
+
+        // Start automatic sliding
+        setInterval(automaticSlide, 300000);
+
+    }
+    catch (error) {
+
+        console.error("Firebase loading error:", error);
+
+    }
+}
+
+startGallery(); 
+
 
 function manualSlide(direction) {
 
@@ -1339,12 +1368,67 @@ function manualSlide(direction) {
     images[currentImage].querySelector("p").textContent;
 
 document.getElementById("ProdName").textContent =
-    description;		
+    description;	
 	
+displayImageProperties(currentImage);	
 	
 }
 
+function displayImageProperties(index) {
 
+    const item = imageDetails[index];
+
+    if (!item) return;
+
+    document.getElementById("ItemName").textContent =
+        item.imageName;
+
+    document.getElementById("ItemUnitpr").textContent =
+        "Period: " + item.period;
+
+    document.getElementById("ItemRetailpr").textContent =
+        "Origin: " + item.origin;
+
+    document.getElementById("ItemWholesalepr").textContent =
+        "Material: " + item.material;
+
+    document.getElementById("ItemColor").textContent =
+        item.description;
+
+}
+
+async function loadImageDetails() {
+
+    const db = getFirestore();
+
+    const q = query(
+        collection(db, "curatorImages"),
+        orderBy("displayOrder")
+    );
+
+    const snapshot = await getDocs(q);
+
+    imageDetails = [];
+
+    snapshot.forEach((doc) => {
+
+        const data = doc.data();
+
+        imageDetails.push({
+
+            id: doc.id,
+            imageName: data.imageName,
+            period: data.period,
+            origin: data.origin,
+            material: data.material,
+            description: data.description
+
+        });
+
+    });
+
+    console.log(imageDetails);
+}
 
 
 

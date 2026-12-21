@@ -975,20 +975,10 @@ input[type=submit]:hover {
    
 </div> 
 
-<div class="gap3vh"></div>
-
-<div class="container-flex-col" style=" border: 0px solid yellow; text-align: center; " >    
-   <p id="ProdName" style="color: white; Font-family: Arial; Font-size: 1.2rem; Font-weight: 600;">Backpack For Men</p>
-   <p id="ProdCatg" style="color: white; Font-family: Arial; Font-size: 0.7rem; Font-weight: 400;">(Nylon & Polyester Items)
-   
-</div>
-
 	 
 	
 <div class="gap3vh"></div>
 <div class="container-flex-row-top" style=" border: 0px solid yellow; " > 
-
-
 
 <div class="gallery-container">
 
@@ -1014,11 +1004,15 @@ input[type=submit]:hover {
             onclick="manualSlide(1)">&#10095;</button>
 
 </div>
-
-
-
 	    
 </div>  
+
+<div class="gap3vh"></div>
+
+<div class="container-flex-col" style=" border: 0px solid yellow; text-align: center; " >    
+   <p id="ProdName" style="color: white; Font-family: Arial; Font-size: 1.2rem; Font-weight: 600;">
+   </p> 
+</div>
 
 
 
@@ -1258,6 +1252,9 @@ input[type=submit]:hover {
  //  alert(navigator.userAgent);
  // const owner = localStorage.getItem('prodowner');
  // vendor.rows[0].cells[0].innerHTML = owner;
+ 
+ document.getElementById("ProdName").textContent =
+    "Backpack For Men";	
  
 const ua = navigator.userAgent;
 let browserInfo = "Other browser";

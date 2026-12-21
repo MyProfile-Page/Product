@@ -359,6 +359,33 @@ input[type=submit]:hover {
   border: 0px solid yellow;
 }
 
+.gallery-container {
+    position: relative;
+    width: 100%;
+}
+
+.gallery-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.gallery-btn.left {
+    left: 2%;
+}
+
+.gallery-btn.right {
+    right: 2%;
+}
+
+
 .container-flex-col {
             border: 0px solid white;
             display: flex;
@@ -623,6 +650,33 @@ input[type=submit]:hover {
   border-radius: 2px;
   border: 0px solid yellow;
 }
+
+.gallery-container {
+    position: relative;
+    width: 100%;
+}
+
+.gallery-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.gallery-btn.left {
+    left: 2%;
+}
+
+.gallery-btn.right {
+    right: 2%;
+}
+
 .container-flex-col {
             border: 0px solid white;
             display: flex;
@@ -933,13 +987,25 @@ input[type=submit]:hover {
 	
 <div class="gap3vh"></div>
 <div class="container-flex-row-top" style=" border: 0px solid yellow; " > 
-<p>&nbsp</p>
-<div class="gallery" style=" border: 0px solid blue; ">
+
+
+
+<div class="gallery-container">
+
+    <button class="gallery-btn left"
+            onclick="manualSlide(-1)">&#10094;</button>
+
+    <div class="gallery" style=" border: 0px solid blue; ">
   <div class="scroll-card"><img src="demo-image-backpack.png" alt="Item 1"></div>
   <div class="scroll-card"><img src="demo-image-bottle.png" alt="Item 2"></div>
   <div class="scroll-card"><img src="demo-image-laptop.png" alt="Item 3"></div>
 </div>
-<p>&nbsp</p>
+
+    <button class="gallery-btn right"
+            onclick="manualSlide(1)">&#10095;</button>
+
+</div>
+
 
 
 	    
@@ -1233,6 +1299,31 @@ function automaticSlide() {
 }
 
 setInterval(automaticSlide, 3000);
+
+function manualSlide(direction) {
+
+    const gallery = document.querySelector(".gallery");
+    const images = gallery.children;
+
+    currentImage += direction;
+
+    if (currentImage >= images.length) {
+        currentImage = 0;
+    }
+
+    if (currentImage < 0) {
+        currentImage = images.length - 1;
+    }
+
+    gallery.scrollTo({
+        left: currentImage * gallery.clientWidth,
+        behavior: "smooth"
+    });
+}
+
+
+
+
 
 
 </script>

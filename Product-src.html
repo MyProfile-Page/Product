@@ -978,8 +978,8 @@ input[type=submit]:hover {
 <div class="gap3vh"></div>
 
 <div class="container-flex-col" style=" border: 0px solid yellow; text-align: center; " >    
-   <p style="color: white; Font-family: Arial; Font-size: 1.2rem; Font-weight: 600;">Backpack For Men</p>
-   <p style="color: white; Font-family: Arial; Font-size: 0.7rem; Font-weight: 400;">(Nylon & Polyester Items)
+   <p id="ProdName" style="color: white; Font-family: Arial; Font-size: 1.2rem; Font-weight: 600;">Backpack For Men</p>
+   <p id="ProdCatg" style="color: white; Font-family: Arial; Font-size: 0.7rem; Font-weight: 400;">(Nylon & Polyester Items)
    
 </div>
 
@@ -995,12 +995,21 @@ input[type=submit]:hover {
     <button class="gallery-btn left"
             onclick="manualSlide(-1)">&#10094;</button>
 
-    <div class="gallery" style=" border: 0px solid blue; ">
-  <div class="scroll-card"><img src="demo-image-backpack.png" alt="Item 1"></div>
-  <div class="scroll-card"><img src="demo-image-bottle.png" alt="Item 2"></div>
-  <div class="scroll-card"><img src="demo-image-laptop.png" alt="Item 3"></div>
+ <div class="gallery" style=" border: 0px solid blue; ">
+  <div class="scroll-card">
+  <img src="demo-image-backpack.png" alt="Item 1">
+  <p>Backpack For Men</p>
+  </div>
+  <div class="scroll-card">
+  <img src="demo-image-bottle.png" alt="Item 2">
+  <p>Green Bottle</p>
+  </div>
+  <div class="scroll-card">
+  <img src="demo-image-laptop.png" alt="Item 3">
+  <p>Laptop Dell</p>
+  </div>
 </div>
-
+<p id="imageDescription" style="color: white; Font-family: Arial; Font-size: 1.2rem; Font-weight: 600;"></p>
     <button class="gallery-btn right"
             onclick="manualSlide(1)">&#10095;</button>
 
@@ -1298,9 +1307,13 @@ function automaticSlide() {
     });
 }
 
-setInterval(automaticSlide, 3000);
+setInterval(automaticSlide, 30000);
 
 function manualSlide(direction) {
+
+    
+
+
 
     const gallery = document.querySelector(".gallery");
     const images = gallery.children;
@@ -1319,6 +1332,14 @@ function manualSlide(direction) {
         left: currentImage * gallery.clientWidth,
         behavior: "smooth"
     });
+	
+	const description =
+    images[currentImage].querySelector("p").textContent;
+
+document.getElementById("ProdName").textContent =
+    description;		
+	
+	
 }
 
 

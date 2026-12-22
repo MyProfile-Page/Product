@@ -1443,18 +1443,18 @@ function displayImageProperties(index) {
 }
 
 async function loadImageDetails() {
-
+    console.log("I am here under loadImagesDetails");
     const db = getFirestore();
 
     const q = query(
         collection(db, "images"),
         orderBy("displayOrder")
     );
-
+    console.log("I am here under loadImagesDetails after query");
     const snapshot = await getDocs(q);
 
     imageDetails = [];
-
+     console.log("I am here under loadImagesDetails after snapshot");
     snapshot.forEach((doc) => {
 
         const data = doc.data();

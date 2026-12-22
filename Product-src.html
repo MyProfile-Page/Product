@@ -1305,8 +1305,8 @@ const firebaseConfig = {
  // const owner = localStorage.getItem('prodowner');
  // vendor.rows[0].cells[0].innerHTML = owner;
  
- document.getElementById("imageName").textContent =
-    "Backpack For Men asad";	
+// document.getElementById("imageName").textContent =
+ //   "Backpack For Men asad";	
  
 const ua = navigator.userAgent;
 let browserInfo = "Other browser";
@@ -1452,10 +1452,14 @@ async function loadImageDetails() {
     );
     console.log("I am here under loadImagesDetails after query");
     const snapshot = await getDocs(q);
+	
+	console.log("Number of images:", snapshot.size);
+
 
     imageDetails = [];
      console.log("I am here under loadImagesDetails after snapshot");
     snapshot.forEach((doc) => {
+	    console.log("docid and docdat:", doc.id, doc.data());
 
         const data = doc.data();
 

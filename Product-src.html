@@ -44,9 +44,17 @@ html.firefox {
 .scroll-container {
   width: 100%;
   height: 100dvh;                 /* Fills the exact height of the screen */
-  overflow-y: scroll;            /* Allows vertical scrolling */
-  scroll-snap-type: y mandatory;  /* Forces the container to snap to items */
+/*  overflow-y: scroll; */           /* Allows vertical scrolling */
+/*  scroll-snap-type: y mandatory; */ /* Forces the container to snap to items */
   scroll-behavior: smooth;
+  
+  
+   display: flex;
+    flex-direction: row;
+    overflow-x: auto;
+    overflow-y: hidden;
+    gap: 15px;
+    scroll-snap-type: x mandatory;
   
   /* Hide standard scrollbars for an app-like look */
 /*  -ms-overflow-style: none; */ /* IE and Edge */
@@ -344,16 +352,19 @@ input[type=submit]:hover {
   scroll-snap-type: x mandatory;
   gap: 0px;
   padding: 0px;
-  height: 62dvh;
+  height: 82dvh;
   border: 0px solid red;
   width: 100%;
   margin: 0 auto;
 }
 .scroll-card {
-  flex: 0 0 100%; /* Shows 80% of the card, hinting that more content exists */
+  flex: 0 0 100%;   /* Shows 80% of the card, hinting that more content exists */
   scroll-snap-align: start;
   border: 0px solid green;
   margin: 0 auto;
+  
+ /* flex: 0 0 250px;  */  
+    
 }
 .scroll-card img {
   width: 100%;
@@ -631,7 +642,7 @@ input[type=submit]:hover {
    ========================================== */
 @media (max-width: 769px) {
 
-.gallery {
+#gallery {
   display: flex;
   flex-direction: row;
   overflow-x: auto;
@@ -990,19 +1001,7 @@ input[type=submit]:hover {
     <button class="gallery-btn left"
             onclick="manualSlide(-1)">&#10094;</button>
 
- <div class="gallery" style=" border: 0px solid blue; ">
-  <div class="scroll-card">
-  <img src="demo-image-backpack.png" alt="Item 1">
-  <p>Backpack For Men</p>
-  </div>
-  <div class="scroll-card">
-  <img src="demo-image-bottle.png" alt="Item 2">
-  <p>Green Bottle</p>
-  </div>
-  <div class="scroll-card">
-  <img src="demo-image-laptop.png" alt="Item 3">
-  <p>Laptop Dell</p>
-  </div>
+ <div id="gallery" class="scroll-container">
 </div>
 
     <button class="gallery-btn right"
@@ -1341,7 +1340,10 @@ console.log(browserInfo);
 let currentImage = 0;
 
 function automaticSlide() {
-    const gallery = document.querySelector(".gallery");
+//    const gallery = document.querySelector(".gallery");
+//    const images = gallery.children;
+	
+	const gallery = document.getElementById("gallery");
     const images = gallery.children;
 
     currentImage++;
@@ -1356,12 +1358,15 @@ function automaticSlide() {
     });
 }
 
-setInterval(automaticSlide, 300000);
+setInterval(automaticSlide, 3000);
 window.manualSlide = function(direction) {
 
 
 
-    const gallery = document.querySelector(".gallery");
+ //   const gallery = document.querySelector(".gallery");
+ //   const images = gallery.children;
+	
+	const gallery = document.getElementById("gallery");
     const images = gallery.children;
 
     currentImage += direction;
@@ -1405,7 +1410,7 @@ async function startGallery() {
         displayImageProperties(currentImage);
 
         // Start automatic sliding
-        setInterval(automaticSlide, 300000);
+        setInterval(automaticSlide, 3000);
 
     }
     catch (error) {
@@ -1439,6 +1444,9 @@ function displayImageProperties(index) {
 
     document.getElementById("imageColor").textContent =
         item.imageColor;
+		
+	document.getElementById("imageColor").textContent =
+        item.imageColor;	
 
 }
 
@@ -1448,7 +1456,7 @@ async function loadImageDetails() {
 
     const q = query(
         collection(db, "images"),
-        orderBy("displayOrder")
+        orderBy("displayOrder", "asc")
     );
     console.log("I am here under loadImagesDetails after query");
     const snapshot = await getDocs(q);
@@ -1470,6 +1478,7 @@ async function loadImageDetails() {
             imageUnitpr: data.imageUnitpr,
             imageRetailpr: data.imageRetailpr,
             imageWholesalepr: data.imageWholesalepr,
+			imageLink: data.imageLink,
             imageColor: data.imageColor
 
         });
@@ -1477,10 +1486,28 @@ async function loadImageDetails() {
     });
 
     console.log(imageDetails);
+
+
+let galleryHTML = "";
+
+imageDetails.forEach((images) => {
+
+    galleryHTML += `
+        <div class="scroll-card">
+
+            <img src="${images.imageLink}"
+                 alt="${images.imageName}">
+
+            <p>${images.imageName}</p>
+
+        </div>
+    `;
+
+});
+
+document.getElementById("gallery").innerHTML =
+    galleryHTML;
 }
-
-
-
 
 </script>
 </body>

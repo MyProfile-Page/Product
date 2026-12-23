@@ -1445,9 +1445,7 @@ function displayImageProperties(index) {
 
     if (!item) return;
 
-    document.getElementById("imageName").textContent =
-        item.imageName;
-
+    
     document.getElementById("imageUnitpr").textContent =
         item.imageUnitpr;
 
@@ -1513,7 +1511,7 @@ imageDetails.forEach((images) => {
             <img src="${images.imageLink}"
                  alt="${images.imageName}">
 
-          <p>${images.imageName}</p>
+          <p style="color:black; text-align: center; text-decoration: underline; font-size: 0.9rem; font-weight: 700;">${images.imageName}</p>
 
         </div>
     `;

@@ -6,7 +6,9 @@
   <title>ProductSnap</title>
   <style>
   
- 
+ html, body {
+    overflow-y: auto;
+}
 
 html {
      
@@ -44,9 +46,17 @@ html.firefox {
 .scroll-container {
   width: 100%;
   height: 100dvh;                 /* Fills the exact height of the screen */
-  overflow-y: scroll;            /* Allows vertical scrolling */
-  scroll-snap-type: y mandatory;  /* Forces the container to snap to Products */
+/*  overflow-y: scroll;   */            /* Allows vertical scrolling */
+/*  scroll-snap-type: y mandatory; */ /* Forces the container to snap to items */
   scroll-behavior: smooth;
+  
+  
+   display: flex;
+    flex-direction: row;
+    overflow-x: auto;
+    overflow-y: auto;
+    gap: 15px;
+    scroll-snap-type: x mandatory;
   
   /* Hide standard scrollbars for an app-like look */
 /*  -ms-overflow-style: none; */ /* IE and Edge */
@@ -74,10 +84,10 @@ html.firefox {
   display: flex;
   flex-direction: column;
  /* justify-content: center;  */  
-  align-Products: center;     
+  align-items: center;     
  /* padding: 15px;  */  
   position: relative;
- border: 0.1vw solid black;
+ border: 0.0vw solid red;
  
  
  
@@ -199,7 +209,7 @@ text-decoration: underline;
             display: flex;
             justify-content: center; 
             flex-direction: column; 			
-            align-Products: center;
+            align-items: center;
        /*   position: absolute;   */
 	   /*	top: 2dvh;            */	
             width: 98%;
@@ -214,7 +224,7 @@ text-decoration: underline;
  
   justify-content: center;
   display: inline-flex;
-  align-Products: center;
+  align-items: center;
   /* gap: 2px;   */
   gap: 2px;
 /* background-color: #25D366; */
@@ -337,21 +347,26 @@ input[type=submit]:hover {
 @media (min-width: 769px) {
 
 
-.scroll-container-gal {
+.gallery {
   display: flex;
   flex-direction: row;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   gap: 0px;
   padding: 0px;
-  height: 28dvh;
+  height: 82dvh;
   border: 0px solid red;
-  width: 63%;
+  width: 100%;
+  margin: 0 auto;
 }
 .scroll-card {
-  flex: 0 0 100%; /* Shows 80% of the card, hinting that more content exists */
+  flex: 0 0 100%;   /* Shows 80% of the card, hinting that more content exists */
   scroll-snap-align: start;
   border: 0px solid green;
+  margin: 0 auto;
+  
+ /* flex: 0 0 250px;  */  
+    
 }
 .scroll-card img {
   width: 100%;
@@ -359,22 +374,70 @@ input[type=submit]:hover {
   border: 0px solid yellow;
 }
 
+.gallery-div {
+   background-color: #00ffff;
+   width: 90%;
+   margin: 0 auto;
+   border-radius: 3vw;
+}
+
+.gallery-container {
+    position: relative;
+    width: 70%;
+	margin: 0 auto;  
+/*	height: 100dvh;   */  
+    border: 0px solid red;	
+}
+
+.gallery-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    padding: 1vw;
+    font-size: .9rem;
+    cursor: pointer;
+}
+
+.gallery-btn.left {
+    left: 2%;
+}
+
+.gallery-btn.right {
+    right: 2%;
+}
+
+
+.container-flex-col {
+            border: 0px solid white;
+            display: flex;
+            justify-content: center; 
+            flex-direction: column; 			
+            align-items: left;  
+            border: 0px solid red;	
+            margin: 0 auto; 
+            width: 60%;  
+                 	
+	        }
 .container-flex-row-top {
             border: 0px solid white;
             display: flex;
             justify-content: center; 
             flex-direction: row; 			
-            align-Products: center;  
+            align-items: center;  
             border: 0px solid red;	
             margin: 0 auto; 
-            width: 60%;          	
-	        }	
+            width: 90%;          	
+	        }				
 .container-flex-row-bottom {
             border: 0px solid white;
             display: flex;
             justify-content: center; 
             flex-direction: row; 			
-            align-Products: center;  
+            align-items: center;  
             border: 0px solid red;	
             margin: 0 auto; 
             width: 45%;          	
@@ -383,60 +446,39 @@ input[type=submit]:hover {
 .custom-table {
     border-collapse: collapse;
     table-layout: fixed; /* VERY IMPORTANT for percentage widths */
-    width: 94%;
+    width: 96%;
     font-family: Arial, sans-serif;
     
-    margin-left: 1.0vw; 
+    margin-left: 4.0vw; 
     margin-right: 0.0vw; 
     border: 0.0vw solid grey; /* Light grey borders */
-  /*  background-color: #7a7a52;  */      
+  /*  background-color: #7a7a52;  */  
+  
 }   
 
- .txt1font {
-    font-size: 1.1rem;
+ .custom-table th, td {
+  border: 0px solid white;
 }
-.firefox .txt1font {
-    font-size: 1.0rem;
+ .tcfont {
+    font-size: 0.8rem;
 }
-.safari .txt1font {
-    font-size: 1.0rem;
+.firefox .tcfont {
+    font-size: 0.8rem;
 }
-.chrome .txt1font,
-.edge .txt1font,
-.opera .txt1font {
-    font-size: 1.1rem;
-}	
+.safari .tcfont {
+    font-size: 0.8rem;
+}
 
- .txt2font {
-    font-size: 1.0rem;
-}
-.firefox .txt2font {
-    font-size: 0.8rem;
-}
-.safari .txt2font {
-    font-size: 0.8rem;
-}
-.chrome .txt2font,
-.edge .txt2font,
-.opera .tx2font {
-    font-size: 1.0rem;
-}	
 
- .txt3font {
-    font-size: 0.8rem;
-}
-.firefox .txt3font {
+.chrome .tcfont {
     font-size: 0.9rem;
-}
-.safari .txt3font {
-    font-size: 0.9rem;
-}
-.chrome .txt3font,
-.edge .txt3font,
-.opera .txt3font {
-    font-size: 0.8rem;
 }	
-
+.edge .tcfont {
+    font-size: 0.9rem;
+}	
+.opera .tcfont {
+    font-size: 0.9rem;
+}	
 
 .headerfont {
     font-size: 1rem;
@@ -454,18 +496,18 @@ input[type=submit]:hover {
 }	
 
 .pwefont {
-    font-size: 1rem;
+    font-size: 0.7rem;
 }
 .firefox .pwefont {
-    font-size: 1rem;
+    font-size: 0.71rem;
 }
 .safari .pwefont {
-    font-size: 1rem;
+    font-size: 0.7m;
 }
 .chrome .pwefont,
 .edge .pwefont,
 .opera .pwefont {
-    font-size: 1rem;
+    font-size: 0.8rem;
 }	
 . preweight {
   font-weight: 100;
@@ -519,11 +561,11 @@ input[type=submit]:hover {
     
      .w3-txt-2 { 
             /* font-size: .6rem;   */		
-			border: 0.5px solid green;
+			border: 0px solid green;
 			text-align: center;
 			margin: 0 auto; 
 			color: white;
-			font-weight: 200;
+			font-weight: 500;
         }
 		
 	
@@ -580,7 +622,7 @@ input[type=submit]:hover {
       border-radius: 8px;
       box-shadow: 0 4px 6px rgba(0,0,0,0.1);
       display: flex;
-      align-Products: center;
+      align-items: center;
       gap: 10px;	   
 	  top: 70vh;
 	  font-size: clamp(0.6rem, 0.7vw, 0.8rem);
@@ -612,21 +654,23 @@ input[type=submit]:hover {
    ========================================== */
 @media (max-width: 769px) {
 
-.scroll-container-gal {
+#gallery {
   display: flex;
   flex-direction: row;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   gap: 0px;
   padding: 0px;
-  height: 16dvh;
+  height: 41dvh;
   border: 0px solid red;
-  width: 63%;
+  width: 100%;
+  margin: 0 auto;
 }
 .scroll-card {
   flex: 0 0 100%; /* Shows 80% of the card, hinting that more content exists */
   scroll-snap-align: start;
   border: 0px solid green;
+  margin: 0 auto;
 }
 .scroll-card img {
   width: 100%;
@@ -634,13 +678,57 @@ input[type=submit]:hover {
   border: 0px solid yellow;
 }
 
+.gallery-div {
+   background-color: #00ffff;
+   width: 90%;
+   margin: 0 auto;
+   border-radius: 3vw;
+}
+
+.gallery-container {
+    position: relative;
+    width: 80%;
+	margin: 0 auto;
+}
+
+.gallery-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    padding: 1vw;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.gallery-btn.left {
+    left: 2%;
+}
+
+.gallery-btn.right {
+    right: 2%;
+}
+
+.container-flex-col {
+            border: 0px solid white;
+            display: flex;
+            justify-content: center; 
+            flex-direction: column; 			
+            align-items: center;  
+            border: 0px solid red;	
+            margin: 0 auto; 
+            width: 96%;          	
+	        }
 
 .container-flex-row-top {
             border: 0px solid white;
             display: flex;
             justify-content: center; 
             flex-direction: row; 			
-            align-Products: center;  
+            align-items: center;  
             border: 0px solid red;	
             margin: 0 auto; 
             width: 98%;          	
@@ -650,7 +738,7 @@ input[type=submit]:hover {
             display: flex;
             justify-content: center; 
             flex-direction: row; 			
-            align-Products: center;  
+            align-items: center;  
             border: 0px solid red;	
             margin: 0 auto; 
             width: 65%;          	
@@ -667,51 +755,31 @@ input[type=submit]:hover {
     border: 0.0vw solid grey; /* Light grey borders */
   /*  background-color: #b3ffb3;  */    
 }   
+.custom-table th, td {
+  border: 0px solid white;
+}
 
-.txt1font {
+.tcfont {
     font-size: 1.2rem;
 }
-.firefox .txt1font {
-    font-size: 1.15rem;
+.firefox .tcfont {
+    font-size: 0.9rem;
 }
-.safari .txt1font {
-    font-size: 1.15rem;
+.safari .tcfont {
+    font-size: 0.9rem;
 }
-.chrome .txt1font,
-.edge .txt1font,
-.opera .txt1font {
-    font-size: 1.3rem;
+
+.chrome .tcfont {
+    font-size: 1.0rem;
+}
+
+.opera .tcfont {
+    font-size: 1.0rem;
 }	
 
-.txt2font {
-    font-size: 1.2rem;
-}
-.firefox .txt2font {
-    font-size: 1.05rem;
-}
-.safari .txt2font {
-    font-size: 1.05rem;
-}
-.chrome .txt2font,
-.edge .txt2font,
-.opera .txt2font {
-    font-size: 1.2rem;
-}
-	
-.txt3font {
-    font-size: 1.2rem;
-}
-.firefox .txt3font {
-    font-size: 0.95rem;
-}
-.safari .txt3font {
-    font-size: 0.95rem;
-}
-.chrome .txt3font,
-.edge .txt3font,
-.opera .txt3font {
-    font-size: 1.1rem;
-}	
+.edge .tcfont {
+    font-size: 1.0rem;
+}		
 
 .headerfont {
     font-size: 1.2rem;
@@ -729,18 +797,18 @@ input[type=submit]:hover {
 }	
 
 .pwefont {
-    font-size: 1rem;
+    font-size: 0.8rem;
 }
 .firefox .pwefont {
-    font-size: 1rem;
+    font-size: 0.8rem;
 }
 .safari .pwefont {
-    font-size: 1rem;
+    font-size: 0.8rem;
 }
 .chrome .pwefont,
 .edge .pwefont,
 .opera .pwefont {
-    font-size: 1.2rem;
+    font-size: 0.9rem;
 }
 . preweight {
   font-weight: 300;
@@ -809,7 +877,7 @@ input[type=submit]:hover {
      
       .ul-cls-rvw {
        list-style-type: none; text-align: left;	   
-	   width: 94%;
+	   width: 89%;
 	    color: white;	
       }	
 	  
@@ -846,7 +914,7 @@ input[type=submit]:hover {
     transform: translateX(-50%);
 
     display: flex;
-    align-Products: center;
+    align-items: center;
     gap: 3px;
 
     padding: 9px 16px;
@@ -881,7 +949,7 @@ input[type=submit]:hover {
       border-radius: 8px;
       box-shadow: 0 4px 6px rgba(0,0,0,0.1);
       display: flex;
-      align-Products: center;
+      align-items: center;
       gap: 10px;	   
 	  top: 87vh;
 	  font-size: clamp(0.8rem, 1.1vw, 1.2rem);
@@ -917,77 +985,130 @@ input[type=submit]:hover {
  
   <!-- The main scrolling timeline -->
   <div class="scroll-container"> 
-  
-    <!-- Image Wrapper 1 -->
-    <div id="Wrapper-Intoduction" class="image-wrapper">	 
+        
+	  <!-- Image Wrapper 1 -->
+    <div class="image-wrapper">	 
     
 	 <div class="container-flex">	 
 	 
-	 <div class="gap2vh"></div>
+	 
 	   
+	   
+<div style="background-color: #1f1f14; border: 0px solid yellow; width: 100%;">	
+<div class="gap4vh"></div>
 
-
-<div style="background-color: #3366cc; border: 1px solid yellow;">
-          <div class="gap6vh"></div>
-          		  
-		  
-		  
-<div class="txt1font" style="Font-family: Arial; color: #ffffcc; font-weight: 650; padding-left: 2vw; padding-right: 2vw; text-decoration: underline; text-align: center;">🚀 Welcome to ProdDataBase 
+<div class="header1div" style="Font-family: Arial; color: #ffffcc; font-weight: 650;  text-decoration: underline; text-align: center;">🚀 Welcome to ProductBook 
 </div>	
 	
-<div class="gap4vh"></div>
-<div class="txt2font" style="Font-family: Arial; color: #ffffcc; font-weight: 600; padding-left: 2vw; padding-right: 2vw; text-align: center; ">
-Give your items a professional digital identity.
-</div>	
 <div class="gap3vh"></div>
-<div class="txt3font" style="Font-family: Arial; color: white;  padding-left: 2vw; padding-right: 2vw;">
-Many micro vendors sell quality products through personal contacts, WhatsApp, Facebook, or local networks, yet they often have no single place where they can explicitly exhibit photos, pricing, availability, contact information and other related details for the Products which they are selling. ProductDataBase transforms Product & vendor details into one modern, easy-to-share web card that helps showcase Products offer and receive inquiries more professionally. Please take a moment to view our sample ProductDataBase page and see how a vendor Product can be presented to customers in just a few seconds.
 
+<div class="header2div" style="Font-family: Arial; color: #ffffcc; font-weight: 600; text-align: center; ">
+Showcase All Your Products Under One Unique Digital Identity.
+</div>
+	
+<div class="gap2vh"></div>
+	 
+	
+<div class="gap4vh"></div>
+<div  class= "gallery-div" style=" border: 0px solid yellow;" > 
+
+
+<p>&nbsp</p>
+<p>&nbsp</p>
+
+
+
+<div class="gallery-container" style="border: 0px solid red; margin: 0 auto; width: 30%;">
+
+    <img src="whiterose-nb-AI-new.png"
+
+</div>
+<p>&nbsp</p>
+<p>&nbsp</p>
+	    
+</div>  
+</div>
+
+<div class="gap4vh"></div>
+
+    
+	
+<div style="color: white; font-size: 0.8rem; padding-left: 1vw;"  >
+Many small vendors offer excellent products through personal contacts, WhatsApp, Facebook, and local networks, yet lack a dedicated online space to present their complete product range.
+
+ProductBook brings all your products together in one attractive, easy-to-share digital gallery, featuring product images, descriptions, prices, and availability.
+
+Explore our sample gallery and discover how we can create a personalized ProductBook that reflects your products, business, and brand. 
 </div>	
-<div class="gap3vh"></div>
-<div class="txt3font" style="Font-family: Arial; color: white; padding-left: 2vw; padding-right: 2vw;">
-Interested in creating a ProductDataBase mobile-friendly page for your product? Contact us using any of the options provided in this demo, and we'll tailor the page to match your Product and brand.
-</div>
-<div class="gap4vh"></div>
-<div class="txt3font" style="Font-family: Arial; color: #ffffcc; font-weight: 600; padding-left: 2vw;  text-align: center; padding-right: 2vw; ">Free For Cost Strained & Struggling Entrepreneurs
-</div>
-<div class="gap4vh"></div>
-
-<div class="txt3font" style="Font-family: Arial; text-align: center; font-weight: 600; padding-left: 2vw;">
-
-<a href="./Product-obj.html" ><p style= "Font-family: Arial; color:#ffffcc;">Tap here or copy/paste the link below in the browser to see sample</p></a>
+	
+<div class="gap4vh"></div> 
+<div class="commondiv" style="Font-family: Arial; text-align: center; font-weight: 600;  ">
+<a href="./Product-obj.html" ><p style= "Font-family: Arial; color:blue;">Tap here or visit link down to see the sample.</p></a>
 </div>		
- <div class="gap4vh"></div> 
-<div class="txt3font" style="Font-family: Arial; color: pink; font-weight: 600; padding-left: 2vw; text-align: center;">
+ <div class="gap2vh"></div> 
+<div class="commondiv" style="Font-family: Arial; color: #ffffcc; font-weight: 550; text-align: center; ">
 
 https://myprofile-page.github.io/Product/Product-obj.html
 </div>		
- <div class="gap4vh"></div> 
-</div>
-
-
-</div>
-   
-  </div>	   
+ <div class="gap3vh"></div> 
 	   
-        
-	   </div>
-	   
-	
 
 	
   
    </div>
   
-  <script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
+import { 
+  getFirestore, 
+  collection, 
+  query,
+  orderBy,
+  addDoc, 
+  setDoc,
+  getDocs, 
+  getDoc,
+  deleteDoc, 
+  doc,
+  where,
+  and,
+  updateDoc,
+  serverTimestamp
+} from "https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js";
+
+// Your web app's Firebase configuration
+
+const firebaseConfig = {
+
+  apiKey: "AIzaSyCFI4xQUWW4fOclc-pKzHNZoIPfmVP1Fhc",
+
+  authDomain: "products-53fc3.firebaseapp.com",
+
+  projectId: "products-53fc3",
+
+  storageBucket: "products-53fc3.firebasestorage.app",
+
+  messagingSenderId: "933370315294",
+
+  appId: "1:933370315294:web:44f7ca5daa367c529d640f"
+
+};
+
+
+
+
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const db = getFirestore(app);
   
-   document.addEventListener('contextmenu', function(event) {
-event.preventDefault();
-alert('Right-click is disabled!');
-});
-    
- 
+     
+  
    // Programmatic jumping without sliding
+   let imageDetails = [];
    const scroller = document.getElementById('main-scroller');
     const dotButtons = document.querySelectorAll('.dot-button');
     const dropDown = document.getElementById('screen-jump');
@@ -1062,9 +1183,14 @@ alert('Right-click is disabled!');
   
    window.addEventListener('load', () => {  
  //  alert(navigator.userAgent);
- localStorage.setItem('prodowner', 'Vendor Details');
+ // const owner = localStorage.getItem('prodowner');
+ // vendor.rows[0].cells[0].innerHTML = owner;
+ 
+// document.getElementById("imageName").textContent =
+ //   "Backpack For Men asad";	
+ 
 const ua = navigator.userAgent;
-let browserInfo = "Other";
+let browserInfo = "Other browser";
 if (ua.includes("Edg/") || ua.includes("EdgiOS")) {
     browserInfo = "Edge";
 	document.documentElement.classList.add("edge");
@@ -1084,14 +1210,186 @@ else if (ua.includes("Safari/")) {
 	
 	
 }
-console.log(browserInfo); 
+console.log(browserInfo);
+
+ 
 
 
 
 
 });  
-   
-</script>
 
+let currentImage = 0;
+
+function automaticSlide() {
+//    const gallery = document.querySelector(".gallery");
+//    const images = gallery.children;
+	
+	const gallery = document.getElementById("gallery");
+    const images = gallery.children;
+
+    currentImage++;
+
+    if (currentImage >= images.length) {
+        currentImage = 0;
+    }
+
+    gallery.scrollTo({
+        left: currentImage * gallery.clientWidth,
+        behavior: "smooth"
+    });
+}
+
+setInterval(automaticSlide, 300000);
+window.manualSlide = function(direction) {
+
+
+
+ //   const gallery = document.querySelector(".gallery");
+ //   const images = gallery.children;
+	
+	const gallery = document.getElementById("gallery");
+    const images = gallery.children;
+
+    currentImage += direction;
+
+    if (currentImage >= images.length) {
+        currentImage = 0;
+    }
+
+    if (currentImage < 0) {
+        currentImage = images.length - 1;
+    }
+
+    gallery.scrollTo({
+        left: currentImage * gallery.clientWidth,
+        behavior: "smooth"
+    });
+	
+	const description =
+    images[currentImage].querySelector("p").textContent;
+
+//  document.getElementById("ProdName").textContent =
+ //  description;	
+	
+displayImageProperties(currentImage);	
+	
+}
+
+
+async function startGallery() {
+
+    try {
+
+        await loadImageDetails();
+
+        if (imageDetails.length === 0) {
+            console.log("No image records found.");
+     //       return;
+        }
+
+        // Display first image information
+        displayImageProperties(currentImage);
+
+        // Start automatic sliding
+        setInterval(automaticSlide, 300000);
+
+    }
+    catch (error) {
+
+        console.error("Firebase loading error:", error);
+
+    }
+}
+
+startGallery(); 
+
+
+
+function displayImageProperties(index) {
+
+    const item = imageDetails[index];
+
+    if (!item) return;
+
+    
+    document.getElementById("imageUnitpr").textContent =
+        item.imageUnitpr;
+
+    document.getElementById("imageRetailpr").textContent =
+         item.imageRetailpr;
+
+    document.getElementById("imageWholesalepr").textContent =
+         item.imageWholesalepr;
+
+    document.getElementById("imageColor").textContent =
+        item.imageColor;
+		
+	document.getElementById("imageColor").textContent =
+        item.imageColor;	
+
+}
+
+async function loadImageDetails() {
+    console.log("I am here under loadImagesDetails");
+    const db = getFirestore();
+
+    const q = query(
+        collection(db, "images"),
+        orderBy("displayOrder", "asc")
+    );
+    console.log("I am here under loadImagesDetails after query");
+    const snapshot = await getDocs(q);
+	
+	console.log("Number of images:", snapshot.size);
+
+
+    imageDetails = [];
+     console.log("I am here under loadImagesDetails after snapshot");
+    snapshot.forEach((doc) => {
+	    console.log("docid and docdat:", doc.id, doc.data());
+
+        const data = doc.data();
+
+        imageDetails.push({
+
+            id: doc.id,
+            imageName: data.imageName,
+            imageUnitpr: data.imageUnitpr,
+            imageRetailpr: data.imageRetailpr,
+            imageWholesalepr: data.imageWholesalepr,
+			imageLink: data.imageLink,
+            imageColor: data.imageColor
+
+        });
+
+    });
+
+    console.log(imageDetails);
+
+
+let galleryHTML = "";
+
+imageDetails.forEach((images) => {
+
+    galleryHTML += `
+        <div class="scroll-card">
+
+            <img src="${images.imageLink}"
+                 alt="${images.imageName}">
+
+          <p style="color:black; text-align: center; text-decoration: underline; font-size: 0.9rem; font-weight: 700;">${images.imageName}</p>
+
+        </div>
+    `;
+
+});
+
+document.getElementById("gallery").innerHTML =
+    galleryHTML;
+}
+
+</script>
 </body>
+
 </html>

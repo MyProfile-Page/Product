@@ -1231,7 +1231,10 @@ const firebaseConfig = {
 
 };
 
-
+document.addEventListener('contextmenu', function(event) {
+event.preventDefault();
+alert('Right-click is disabled!');
+});
 
 
 
@@ -1321,7 +1324,7 @@ const firebaseConfig = {
  // vendor.rows[0].cells[0].innerHTML = owner;
  
 // document.getElementById("imageName").textContent =
- //   "Backpack For Men asad";	
+ //   "Backpack For Men";	
  
 const ua = navigator.userAgent;
 let browserInfo = "Other browser";

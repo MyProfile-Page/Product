@@ -306,8 +306,7 @@ input[type=submit]:hover {
     overflow-y: auto;
     gap: 15px;
     scroll-snap-type: x mandatory;
-	  padding-bottom: calc(5vh + env(safe-area-inset-bottom));
-    
+	padding-bottom: calc(5vh + env(safe-area-inset-bottom));   
 }
 
 
@@ -332,15 +331,25 @@ input[type=submit]:hover {
   scroll-snap-align: start;
   border: 0px solid green;
   margin: 0 auto;
-  
- /* flex: 0 0 250px;  */  
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
     
 }
 .scroll-card img {
   width: 100%;
   border-radius: 2px;
   border: 0px solid yellow;
+  max-height: 90%;
+  max-width: 100%;
+  object-fit: contain;
 }
+
+.scroll-card p {
+    flex-shrink: 0;
+    margin-top: 5px;
+}
+
 
 .gallery-div {
    background-color: #00ffff;
@@ -694,7 +703,7 @@ input[type=submit]:hover {
 
 .gallery-btn {
     position: absolute;
-    top: 50%;
+    top: 45%;
     transform: translateY(-50%);
     z-index: 5;
     background: rgba(0,0,0,0.5);

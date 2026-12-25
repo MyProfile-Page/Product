@@ -347,6 +347,16 @@ input[type=submit]:hover {
    ========================================== */
 @media (min-width: 769px) {
 
+.class-gallery {
+    height: 17vh;    
+	 display: flex;
+    flex-direction: row;
+    overflow-x: auto;
+    overflow-y: auto;
+    gap: 15px;
+    scroll-snap-type: x mandatory;
+}
+
 
 .gallery {
   display: flex;
@@ -648,6 +658,16 @@ input[type=submit]:hover {
    MOBILE OPTIMIZATIONS (Screens smaller than 768px)
    ========================================== */
 @media (max-width: 769px) {
+
+.class-gallery {
+    height: 17vh;    
+	 display: flex;
+    flex-direction: row;
+    overflow-x: auto;
+    overflow-y: auto;
+    gap: 15px;
+    scroll-snap-type: x mandatory;
+}
 
 #gallery {
   display: flex;
@@ -1013,7 +1033,7 @@ input[type=submit]:hover {
 <div class="gallery-container" style="border: 0x solid red;">
     <button class="gallery-btn left"
             onclick="manualSlide(-1)">&#10094;</button>
- <div id="gallery" class="scroll-container"></div>
+ <div id="gallery" class="class-gallery"></div>
     <button class="gallery-btn right"
             onclick="manualSlide(1)">&#10095;</button>
 </div>

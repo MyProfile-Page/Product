@@ -284,6 +284,14 @@ input[type=submit]:hover {
    ========================================== */
 @media (min-width: 769px) {
 
+  .demo-class {  
+            	  
+		    text-decoration: underline;
+			color: yellow;
+			margin: 0 auto;
+			width: 28%;           	
+        }
+
 .container-flex {
             border: 1px solid green;
             display: flex;
@@ -445,8 +453,6 @@ input[type=submit]:hover {
 .safari .tcfont {
     font-size: 0.8rem;
 }
-
-
 .chrome .tcfont {
     font-size: 0.8rem;
 }	
@@ -525,8 +531,7 @@ input[type=submit]:hover {
 		    text-decoration: underline;
 			color: white;
 			margin: 0 auto;
-			width: 40%;
-           	
+			width: 40%;           	
         }
 	        
     
@@ -624,6 +629,14 @@ input[type=submit]:hover {
    MOBILE OPTIMIZATIONS (Screens smaller than 768px)
    ========================================== */
 @media (max-width: 769px) {
+
+.demo-class {  
+              
+		    text-decoration: underline;
+			color: yellow;
+			margin: 0 auto;
+			width: 80%;           	
+        }
 
 .container-flex {
             border: 1px solid green;
@@ -1174,10 +1187,12 @@ input[type=submit]:hover {
 	 
 </a>
  
-
+   
+ 
 </div>
-
-    <div class="gap4vh"></div>
+     <div class="gap1vh"></div>
+     <div class="demo-class pwefont">For Demonstration Only</div>
+    <div class="gap1vh"></div>
    
 	   
 	   
@@ -1226,10 +1241,7 @@ const firebaseConfig = {
 
 };
 
-document.addEventListener('contextmenu', function(event) {
-event.preventDefault();
-alert('Right-click is disabled!');
-});
+
 
 
 

@@ -1160,7 +1160,7 @@ input[type=submit]:hover {
 
 <div class="container-flex-row-top" style=" border: 0px solid yellow; " > 
 
-  <a href="tel:+16479379234"  >
+  <a href="tel:+16479866432"  >
             <span style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:#0078D4;font-family:Arial,sans-serif; justify-content: center; border: 0.0px solid white; color: red; padding: 1px; font: 20px;"> ☎</span>
             <span class="w3-txt-2 pwefont" style="color: white; ">Phone&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp</span>
          </a>         
@@ -1248,6 +1248,12 @@ const firebaseConfig = {
   // Initialize Firebase
   const app = initializeApp(firebaseConfig);
   const db = getFirestore(app);
+  
+  
+   document.addEventListener('contextmenu', function(event) {
+event.preventDefault();
+alert('Right-click is disabled!');
+});
   
      
   

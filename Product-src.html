@@ -142,6 +142,11 @@ text-decoration: underline;
    ========================================== */
 @media (min-width: 769px) {
 
+  .table-area {
+    width: 90%;
+	margin: 0 auto;	
+  }	
+
   .demo-class {  
             	  
 		    text-decoration: underline;
@@ -166,6 +171,7 @@ text-decoration: underline;
 		
 
 .class-gallery {
+    border: 0px solid red;	
     height: 50vh;    
 	 display: flex;
     flex-direction: row;
@@ -175,7 +181,7 @@ text-decoration: underline;
     scroll-snap-type: x mandatory;
 /*	padding-bottom: calc(2vh + env(safe-area-inset-bottom)); */ 
     padding-bottom: 1vh; 
-    border: 1px solid red;	
+    
 }
 
 
@@ -350,6 +356,11 @@ text-decoration: underline;
    MOBILE OPTIMIZATIONS (Screens smaller than 768px)
    ========================================== */
 @media (max-width: 769px) {
+
+ .table-area {
+    width: 100%;
+	margin: 0 auto;	
+  }	
 
 .demo-class {  
               
@@ -607,7 +618,7 @@ text-decoration: underline;
 <div class="gallery-container" style="border: 0px solid red;">
     <button class="gallery-btn left"
             onclick="manualSlide(-1)">&#10094;</button>
- <div id="gallery" class="class-gallery" style="border: 0px solid green;"></div>
+ <div id="gallery" class="class-gallery" style="border: 1px solid red;"></div>
     <button class="gallery-btn right"
             onclick="manualSlide(1)">&#10095;</button>
 </div>
@@ -622,7 +633,7 @@ text-decoration: underline;
 
 <div class="gap3vh"></div>    
 		  
-	<div style="background-color: #1f1f14; border: 0px solid yellow;">
+	<div class = "table-area" style="background-color: #1f1f14; border: 0px solid yellow;">
 	
 	<div class="container-flex-row" style=" border: 0px solid red; " > 
 	<table id = "specification" class="custom-table">

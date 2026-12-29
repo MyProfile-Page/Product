@@ -142,6 +142,15 @@ text-decoration: underline;
    ========================================== */
 @media (min-width: 769px) {
 
+  .ul-cls {
+      text-align: left;
+	  left: 3%;
+	  width: 90%;
+	  color: white;
+	  font-size: .7rem;
+	/*  list-style-type: none;  */ 
+      }	
+
   .table-area {
     width: 90%;
 	margin: 0 auto;	
@@ -263,7 +272,7 @@ text-decoration: underline;
 }
 
 .container-flex-row {
-            border: 0px solid white;
+            border: 1px solid red;
             display: flex;
             justify-content: center; 
             flex-direction: row; 			
@@ -276,12 +285,12 @@ text-decoration: underline;
 .custom-table {
     border-collapse: collapse;
     table-layout: fixed; /* VERY IMPORTANT for percentage widths */
-    width: 96%;
+    width: 100%;
     font-family: Arial, sans-serif;
     
-    margin-left: 4.0vw; 
+    margin-left: 0.0vw; 
     margin-right: 0.0vw; 
-    border: 0.0vw solid grey; /* Light grey borders */
+    border: 0px solid red; /* Light grey borders */
   /*  background-color: #7a7a52;  */  
   
 }   
@@ -633,96 +642,132 @@ text-decoration: underline;
 
 <div class="gap3vh"></div>    
 		  
-	<div class = "table-area" style="background-color: #1f1f14; border: 0px solid yellow;">
+	<div class = "table-area" style="background-color: #003300; border: 0.3px solid yellow;">
 	
 	<div class="container-flex-row" style=" border: 0px solid red; " > 
 	<table id = "specification" class="custom-table">
     <colgroup>
-        <col style="width:28%;">
-        <col style="width:72%;">
+        <col style="width:8%;">
+		<col style="width:22%;">
+        <col style="width:70%;">
     </colgroup>  
     <thead>        
 	 
 	  <tr style="height: 1dvh">
-        <th colspan="2" class="tcfont" style="text-decoration: underline; text-align: left; font-weight: 500; color: #ffffcc;   "></th>                     
+        <th colspan="3" class="tcfont" style="text-decoration: underline; text-align: left; font-weight: 500; color: #ffffcc;   "></th>                     
       </tr>  
-	 <tr style="height: 3dvh">
-        <td class="tcfont" style="text-align: left; width: 28%; font-weight: 400; color:white;  ">State:</td>
-        <td class="tcfont" style="text-align: left; width: 72%; font-weight: 400; color:white; ">Solid</td>              
-      </tr>
-	  <tr style="height: 3dvh">
-        <td class="tcfont" style="text-align: left; width: 28%; font-weight: 400; color:white;  ">Unit:</td>
-        <td class="tcfont" style="text-align: left; width: 72%; font-weight: 400; color:white;  ">Each</td>
-	   </tr>
-       <tr style="height: 3dvh">  
-        <td class="tcfont" style="text-align: left; width: 28%; font-weight: 400; color:white; ">Type:</td>
-        <td class="tcfont" style="text-align: left; width: 72%; font-weight: 400; color:white;  ">Non-consum</td>		
-      </tr>	
 	  
-	   <tr style="height: 3dvh">
-        <td class="tcfont" style="text-align: left; width: 28%; font-weight: 400; color:white;  ">Expiry:</td>
-        <td class="tcfont" style="text-align: left; width: 72%; font-weight: 400; color:white;  ">Not Applicable</td>
-	   </tr>
-       <tr style="height: 3dvh">   
-        <td class="tcfont" style="text-align: left; width: 28%; font-weight: 400; color:white;  ">Color:</td>
-        <td class="tcfont" id="imageColor" style="text-align: left; width: 72%; font-weight: 400; color:white;  ">Black</td>		
-      </tr>	
-	   <tr style="height: 3dvh">
-        <td class="tcfont" style="text-align: left; width: 20%; font-weight: 400; color:white; ">Wght:</td>
-        <td class="tcfont" style="text-align: left; width: 80%; font-weight: 400; color:white;  ">1.5 Kg.</td>              
-      </tr>
-	   <tr style="height: 3dvh">	   
-        <td class="tcfont" style="text-align: left; width: 60%; font-weight: 400; color:white;  ">Pckg:</td>
-        <td class="tcfont" style="text-align: left; width: 40%; font-weight: 400; color:white;  ">Carton Box</td>		
-        </tr>
-		
-    </thead>
-    </table>
-	<div class="gap2vh"></div>	
-	<table id = "pricing" class="custom-table">
-    <colgroup>
-        <col style="width:55%;">
-        <col style="width:45%;">
-    </colgroup>  
-    <thead>   
-	   
-      <tr style="height: 1dvh">
-        <th colspan="2" class="tcfont" style="text-decoration: underline; text-align: left; font-weight: 500; color: #ffffcc;   "></th>                     
-      </tr>  	  
-	    <tr style="height: 3dvh">
-        <td class="tcfont" style="text-align: left; width: 60%; font-weight: 400; color:white;  ">Unit Price:</td>
-        <td class="tcfont" id="imageUnitpr" style="text-align: left; width: 40%; font-weight: 400; color:white;  ">$50.00</td>
-	   </tr>
+	   <tr style="height: 1dvh">
+        <th colspan="3" class="tcfont" style="text-decoration: underline; text-align: left; font-weight: 500; color: #ffffcc;   "></th>                     
+      </tr>  
+	  
+	  
+     
+       <tr style="height: 3dvh">  
        
-        <tr style="height: 3dvh">	   
-        <td class="tcfont" style="text-align: left; width: 60%; font-weight: 400; color:white;  ">Retail Price:</td>
-        <td class="tcfont" id="imageRetailpr" style="text-align: left; width: 40%; font-weight: 400; color:white;  ">$59.99</td>		
-        </tr>
-        <tr style="height: 3dvh">	   
-        <td class="tcfont"  style="text-align: left; width: 60%; font-weight: 400; color:white;  ">Wholsle Pr:</td>
-        <td class="tcfont" id="imageWholesalepr" style="text-align: left; width: 40%; font-weight: 400; color:white;  ">$39.99</td>		
-        </tr>	
-        <tr style="height: 3dvh">	   
-        <td class="tcfont" style="text-align: left; width: 60%; font-weight: 400; color:white;  ">Discount:</td>
-        <td class="tcfont" style="text-align: left; width: 40%; font-weight: 400; color:white;  ">10%</td>		
-        </tr>	
-		 <tr style="height: 3dvh">	   
-        <td class="tcfont" style="text-align: left; width: 60%; font-weight: 400; color:white;  ">Specl Offer:</td>
-        <td class="tcfont" style="text-align: left; width: 40%; font-weight: 400; color:white;  ">Sale End</td>		
-        </tr>
-		
+		<td class="tcfont" style="text-align: left; width: 6%; font-weight: 400; color:yellow; ">
+		 <svg viewBox="0 0 64 64" width="24" height="24">
+  <path d="M9 15h29l17 17-23 23L9 32Z"
+        fill="none" stroke="#1769AA" stroke-width="3"
+        stroke-linejoin="round"/>
+  <circle cx="20" cy="25" r="3" fill="#ffffff"/>
+  <path d="M35 24c-7-5-13 5-5 8l5 2c8 3 1 13-7 8m5-23v27"
+        fill="none" stroke="#ffffff" stroke-width="2.7"
+        stroke-linecap="round"/>
+</svg>
+		</td>
+	 <td class="tcfont" style="text-align: left; width: 24%; font-weight: 400; color:yellow; ">
+		Price:</td>	
+        <td class="tcfont" style="text-align: left; width: 70%; font-weight: 400; color:white;  ">$350.99 320-Discount 22%</td>			
+		</tr>
 		 <tr style="height: 3dvh">
-        <td class="tcfont" style="text-align: left; width: 20%; font-weight: 400; color:white;  ">Online Pay:</td>
-        <td class="tcfont" style="text-align: left; width: 80%; font-weight: 400; color:white;  ">PayPal</td>
+        
+		<td class="tcfont" style="text-align: left; width: 14%; font-weight: 400; color:yellow; ">
+		 <svg viewBox="0 0 64 64" width="24" height="24">
+  <path d="m32 6 8 17 18 2-13 13 3 19-16-9-16 9 3-19L6 25l18-2Z"
+        fill="#F5B82E" stroke="#D79512"
+        stroke-width="2.5" stroke-linejoin="round"/>
+</svg>
+		</td>
+		<td class="tcfont" style="text-align: left; width: 24%; font-weight: 400; color:yellow;  ">Rating:</td>
+        <td class="tcfont" style="text-align: left; width: 62%; font-weight: 600; color:white; font-size: 1.0rem; ">
+		******(4.8)</td>
 	   </tr>
-        <tr style="height: 3dvh">	   
-        <td class="tcfont" style="text-align: left; width: 20%; font-weight: 400; color:white;  ">Offline Pay:</td>
-		 <td class="tcfont" style="text-align: left; width: 80%; font-weight: 400; color:white;  ">
-        Check</td>		
-        </tr>          			
-  	 
+		
+       <tr style="height: 3dvh">  
+        <td class="tcfont" style="text-align: left; width: 14%; font-weight: 400; color:yellow; ">
+		</td>
+        <td class="tcfont" style="text-align: left; width: 24%; font-weight: 400; color:white;  "></td>	
+		<td class="tcfont" style="text-align: left; width: 62%; font-weight: 400; color:white;  "></td>	
+		</tr>
+      
+	 <tr style="height: 3dvh">
+        
+		<td class="tcfont" style="text-align: left; width: 14%; font-weight: 400; color:yellow; ">
+		 <svg viewBox="0 0 64 64" width="24" height="24">
+  <path d="M13 6h26l12 12v40H13Z"
+        fill="white" stroke="#23865B"
+        stroke-width="3" stroke-linejoin="round"/>
+  <path d="M39 6v13h12M21 29h22M21 37h22M21 45h15"
+        fill="none" stroke="#23865B"
+        stroke-width="3" stroke-linecap="round"/>
+</svg>
+		</td>
+		<td class="tcfont" style="text-align: left; width: 24%; font-weight: 600; color:yellow; ">	
+		  DescP:		
+		</td>
+        <td class="tcfont" style="text-align: left; width: 62%; font-weight: 400; color:white; ">		 
+		LapTop Brand DTMG
+		</td>              
+      </tr>
+	  
+	   <tr style="height: 3dvh">  
+        <td class="tcfont" style="text-align: left; width: 14%; font-weight: 400; color:yellow; ">
+		</td>
+        <td class="tcfont" style="text-align: left; width: 24%; font-weight: 400; color:white;  "></td>	
+		 <td class="tcfont" style="text-align: left; width: 62%; font-weight: 400; color:white;  "></td>	
+		</tr>
+	  
+	 <tr style="height: 3dvh">
+        <td class="tcfont" style="text-align: left; width: 14%; font-weight: 600; color:yellow; ">		 		
+		</td>
+		 <td class="tcfont" style="text-align: left; width: 24%; font-weight: 400; color:white;  "></td>	
+        <td class="tcfont" style="text-align: left; width: 62%; font-weight: 400; color:white; vertical align: top; ">		 
+		<ul class="ul-cls" style="padding-left: 10%;">		
+   <li>Powerfull G3 CPU Processor</li>
+  <li>max 6 hrs battery life for every use</li>
+  <li>15 inches screen, 1.5 Kg</li>
+  <li>500 GB storage, Black Color </li>
+  
+</ul>    
+		</td>              
+      </tr>  
+	
+	  <tr style="height: 3dvh">  
+        <td class="tcfont" style="text-align: left; width: 14%; font-weight: 400; color:yellow; ">
+		</td>
+        <td class="tcfont" style="text-align: left; width: 24%; font-weight: 400; color:white;  "></td>
+         <td class="tcfont" style="text-align: left; width: 62%; font-weight: 400; color:white;  "></td>			
+		</tr>
+	   <tr style="height: 3dvh">
+       
+		<td class="tcfont" style="text-align: left; width: 14%; font-weight: 400; color:yellow; ">
+		<svg viewBox="0 0 64 64" width="24" height="24">
+  <path d="M32 57S10 37 10 24a22 22 0 1 1 44 0C54 37 32 57 32 57Z"
+        fill="#E85B55" stroke="#B83B37" stroke-width="2.5"/>
+  <circle cx="32" cy="24" r="8" fill="white"/>
+</svg>
+		</td>
+		 <td class="tcfont" style="text-align: left; width: 24%; font-weight: 400; color:yellow;  ">Loc:</td>
+		  <td class="tcfont" style="text-align: left; width: 62%; font-weight: 400; color:white; ">		 
+		 North York, Yonge Street, Ontario
+		</td> 
+      </tr>
+     
+		
     </thead>
     </table>
+	
 	</div>
    
  <div class="gap2vh"></div>		

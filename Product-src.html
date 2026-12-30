@@ -147,8 +147,8 @@ text-decoration: underline;
 	  left: 3%;
 	  width: 90%;
 	  color: white;
-	  font-size: .7rem;
-	/*  list-style-type: none;  */ 
+	  font-size: .8rem;
+	  list-style-type: none;
       }	
 
   .table-area {
@@ -365,6 +365,15 @@ text-decoration: underline;
    MOBILE OPTIMIZATIONS (Screens smaller than 768px)
    ========================================== */
 @media (max-width: 769px) {
+
+ .ul-cls {
+      text-align: left;
+	  left: 1%;
+	  width: 90%;
+	  color: white;
+	  font-size: .8rem;
+	  list-style-type: none;
+      }	
 
  .table-area {
     width: 100%;
@@ -689,7 +698,19 @@ text-decoration: underline;
         <td id = "imageRating" class="tcfont" style="text-align: left; width: 62%; font-weight: 600; color:white;  ">
 		******(4.8)</td>
 	   </tr>
-		
+	   <tr style="height: 3dvh">       
+		<td class="tcfont" style="text-align: left; width: 14%; font-weight: 400; color:yellow; ">
+		<svg viewBox="0 0 64 64" width="20" height="20">
+  <path d="M32 57S10 37 10 24a22 22 0 1 1 44 0C54 37 32 57 32 57Z"
+        fill="#E85B55" stroke="#B83B37" stroke-width="2.5"/>
+  <circle cx="32" cy="24" r="8" fill="white"/>
+</svg>
+		</td>
+		 <td class="tcfont" style="text-align: left; width: 24%; font-weight: 400; color:yellow;  ">Stock:</td>
+		  <td id = "imageAvail" class="tcfont" style="text-align: left; width: 62%; font-weight: 400; color:white; ">		 
+		 North York, Yonge Street, Ontario
+		</td> 
+      </tr>	
        
       
 	 <tr style="height: 3dvh">
@@ -723,7 +744,7 @@ text-decoration: underline;
 		</td>
 		 <td class="tcfont" style="text-align: left; width: 24%; font-weight: 400; color:white;  "></td>	
         <td class="tcfont" style="text-align: left; width: 62%; font-weight: 400; color:white; vertical align: top; ">		 
-		<ul class="ul-cls" style="padding-left: 10%;">		
+		<ul class="ul-cls" style="padding-left: 0%;">		
    <li id = "imagePtl1" >Powerfull G3 CPU Processor</li>
   <li id = "imagePtl2" >max 6 hrs battery life for every use</li>
   <li id = "imagePtl3" >15 inches screen, 1.5 Kg</li>
@@ -740,20 +761,7 @@ text-decoration: underline;
 		</tr>
 	
 	  
-	   <tr style="height: 3dvh">
-       
-		<td class="tcfont" style="text-align: left; width: 14%; font-weight: 400; color:yellow; ">
-		<svg viewBox="0 0 64 64" width="20" height="20">
-  <path d="M32 57S10 37 10 24a22 22 0 1 1 44 0C54 37 32 57 32 57Z"
-        fill="#E85B55" stroke="#B83B37" stroke-width="2.5"/>
-  <circle cx="32" cy="24" r="8" fill="white"/>
-</svg>
-		</td>
-		 <td class="tcfont" style="text-align: left; width: 24%; font-weight: 400; color:yellow;  ">Loc:</td>
-		  <td id = "imageAvail" class="tcfont" style="text-align: left; width: 62%; font-weight: 400; color:white; ">		 
-		 North York, Yonge Street, Ontario
-		</td> 
-      </tr>
+	   
      
 		
     </thead>
@@ -886,14 +894,7 @@ window.manualSlide = function(direction) {
 
     currentImage += direction;
 	
-	console.log("After increment:", currentImage);
-    console.log("Selected image:", images[currentImage]);
 	
-	console.log("11th element HTML:",
-    images[10].innerHTML);
-
-console.log("11th element text:",
-    images[10].textContent);
 
     if (currentImage >= images.length) {
         currentImage = 0;
@@ -991,7 +992,11 @@ async function loadImageDetails() {
             imageAvail: data.imageAvail,
             imageRating: data.imageRating,
 			imageLink: data.imageLink,
-            imageDescp: data.imageDescp
+            imageDescp: data.imageDescp,
+			imagePtl1: data.imagePtl1,
+			imagePtl2: data.imagePtl2,
+			imagePtl3: data.imagePtl3,
+			imagePtl4: data.imagePtl4
 
         });
 

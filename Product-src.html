@@ -222,7 +222,7 @@ text-decoration: underline;
 }
 .scroll-card img {
   width: 100%;
-  border-radius: 2px;
+  border-radius: 15px;
   border: 0px solid yellow;
   max-height: 90%;
   max-width: 100%;
@@ -438,7 +438,7 @@ text-decoration: underline;
 }
 .scroll-card img {
   width: 100%;
-  border-radius: 2px;
+  border-radius: 15px;
   border: 0px solid yellow;
   
    max-height: 90%;
@@ -814,10 +814,10 @@ const firebaseConfig = {
   const db = getFirestore(app);
   
   
- //  document.addEventListener('contextmenu', function(event) {
- //  event.preventDefault();
- //   alert('Right-click is disabled!');
- // });     
+   document.addEventListener('contextmenu', function(event) {
+   event.preventDefault();
+    alert('Right-click is disabled!');
+  });     
   
    // Programmatic jumping without sliding
    let imageDetails = [];     
